@@ -16,6 +16,7 @@ SW : PA7
 #include "depmel/sh.h"
 #include "depmel/sw.h"
 #include "depmel/sakurai.h"
+#include "depmel/uta3san.h"
 
 #define MTRKS 4
 #define BTN_DOWN ~VPORTB.IN&(1<<3)
@@ -191,6 +192,8 @@ void main(){
 		blink(0b00110011);sleep();play(mellow_time);
 		blink(0b00110011);sleep();play(cappuccino);
 		blink(0b00110011);sleep();play(ogawa_no_seseragi);
+		blink(0b00110011);sleep();play(waltzing_in_the_rain2);
+		blink(0b00110011);sleep();play(Fillmore);
 	}
 }
 
